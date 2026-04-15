@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation - Pawar Jewellery</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f3ff 0%, #f0e6ff 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(139, 92, 246, 0.15);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
+            padding: 40px 30px;
+            text-align: center;
+            color: white;
+        }
+        
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        
+        .header p {
+            font-size: 14px;
+            opacity: 0.95;
+        }
+        
+        .content {
+            padding: 40px 30px;
+        }
+        
+        .greeting {
+            font-size: 16px;
+            color: #1f2937;
+            margin-bottom: 24px;
+            line-height: 1.8;
+        }
+        
+        .greeting strong {
+            color: #8b5cf6;
+        }
+        
+        .section {
+            margin-bottom: 32px;
+        }
+        
+        .section-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #f3e8ff;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .order-info {
+            background: linear-gradient(135deg, #f9f7ff 0%, #f3e8ff 100%);
+            padding: 16px;
+            border-left: 4px solid #8b5cf6;
+            border-radius: 8px;
+            margin-bottom: 16px;
+        }
+        
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        
+        .info-row:last-child {
+            margin-bottom: 0;
+        }
+        
+        .info-label {
+            color: #6b7280;
+            font-weight: 500;
+        }
+        
+        .info-value {
+            color: #1f2937;
+            font-weight: 600;
+        }
+        
+        .product-item {
+            display: flex;
+            gap: 15px;
+            padding: 16px;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            background: #fafafa;
+        }
+        
+        .product-image {
+            width: 70px;
+            height: 70px;
+            border-radius: 6px;
+            object-fit: cover;
+            border: 1px solid #d1d5db;
+        }
+        
+        .product-details {
+            flex: 1;
+        }
+        
+        .product-name {
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 6px;
+            font-size: 14px;
+        }
+        
+        .product-meta {
+            font-size: 13px;
+            color: #6b7280;
+            margin-bottom: 8px;
+        }
+        
+        .product-price {
+            font-weight: 700;
+            color: #8b5cf6;
+            font-size: 15px;
+        }
+        
+        .address-block {
+            background: #f9f7ff;
+            padding: 16px;
+            border-radius: 8px;
+            border-left: 4px solid #8b5cf6;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #1f2937;
+        }
+        
+        .address-name {
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 8px;
+        }
+        
+        .summary {
+            background: linear-gradient(135deg, #f9f7ff 0%, #f3e8ff 100%);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+        
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+        
+        .summary-row:last-child {
+            margin-bottom: 0;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 2px solid #e9d5ff;
+            font-weight: 700;
+            font-size: 16px;
+            color: #8b5cf6;
+        }
+        
+        .summary-label {
+            color: #6b7280;
+        }
+        
+        .summary-value {
+            color: #1f2937;
+            font-weight: 600;
+        }
+        
+        .discount {
+            color: #059669;
+            font-weight: 600;
+        }
+        
+        .cta-section {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
+            color: white;
+            padding: 14px 40px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(139, 92, 246, 0.4);
+        }
+        
+        .note {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 12px 16px;
+            border-radius: 6px;
+            font-size: 13px;
+            color: #92400e;
+            margin-bottom: 24px;
+        }
+        
+        .footer {
+            background: #1f2937;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            font-size: 12px;
+        }
+        
+        .footer-content {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        
+        .footer-divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.1);
+            margin: 20px 0;
+        }
+        
+        .social-links {
+            margin-top: 15px;
+        }
+        
+        .social-links a {
+            display: inline-block;
+            width: 32px;
+            height: 32px;
+            line-height: 32px;
+            background: #8b5cf6;
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            margin: 0 5px;
+            font-size: 14px;
+        }
+        
+        .emoji {
+            font-size: 18px;
+            margin-right: 6px;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                border-radius: 0;
+            }
+            
+            .content {
+                padding: 25px 20px;
+            }
+            
+            .product-item {
+                flex-direction: column;
+            }
+            
+            .product-image {
+                width: 100%;
+                height: auto;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>✨ Order Confirmed!</h1>
+            <p>Thank you for your purchase at Pawar Jewellery</p>
+        </div>
+        
+        <!-- Content -->
+        <div class="content">
+            <!-- Greeting -->
+            <div class="greeting">
+                <span class="emoji">👋</span>
+                Hello <strong>{{ user_name }}</strong>,
+                <br>
+                Your order has been successfully placed! We're thrilled to help you shine with our premium jewellery collection.
+            </div>
+            
+            <!-- Order Details -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="emoji">📦</span> Order Details
+                </div>
+                <div class="order-info">
+                    <div class="info-row">
+                        <span class="info-label">Order Number</span>
+                        <span class="info-value">#{{ order_id }}</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Order Date</span>
+                        <span class="info-value">{{ order_date }}</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Delivery Status</span>
+                        <span class="info-value" style="color: #f59e0b;">⏳ Pending</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Products -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="emoji">💎</span> Your Jewellery Selection
+                </div>
+                {% for item in items %}
+                <div class="product-item">
+                    {% if item.product_image %}
+                    <img src="{{ item.product_image }}" alt="{{ item.product_name }}" class="product-image">
+                    {% else %}
+                    <div class="product-image" style="background: #e5e7eb; display: flex; align-items: center; justify-content: center;">💍</div>
+                    {% endif %}
+                    <div class="product-details">
+                        <div class="product-name">{{ item.product_name }}</div>
+                        <div class="product-meta">
+                            <span>Qty: {{ item.quantity }}x</span>
+                        </div>
+                        <div class="product-price">₹{{ item.price }}</div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            
+            <!-- Price Summary -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="emoji">💰</span> Price Breakdown
+                </div>
+                <div class="summary">
+                    <div class="summary-row">
+                        <span class="summary-label">Subtotal</span>
+                        <span class="summary-value">₹{{ subtotal }}</span>
+                    </div>
+                    {% if discount_amount > 0 %}
+                    <div class="summary-row">
+                        <span class="summary-label">Discount {% if coupon_code %}<span style="color: #8b5cf6;">({{ coupon_code }})</span>{% endif %}</span>
+                        <span class="summary-value discount">-₹{{ discount_amount }}</span>
+                    </div>
+                    {% endif %}
+                    <div class="summary-row">
+                        <span>Total Amount</span>
+                        <span>₹{{ total_amount }}</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Shipping Address -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="emoji">🏠</span> Delivery Address
+                </div>
+                <div class="address-block">
+                    <div class="address-name">{{ shipping_name }}</div>
+                    {{ shipping_address_line1 }}<br>
+                    {% if shipping_address_line2 %}{{ shipping_address_line2 }}<br>{% endif %}
+                    {{ shipping_city }}, {{ shipping_state }} {{ shipping_pincode }}<br>
+                    {{ shipping_country }}<br>
+                    <br>
+                    <strong>📞 Phone:</strong> {{ shipping_phone }}
+                </div>
+            </div>
+            
+            <!-- Note -->
+            <div class="note">
+                <strong>⏱️ Note:</strong> Your order is being processed and will be shipped within 2-3 business days. You'll receive a tracking number via email.
+            </div>
+            
+            <!-- CTA Button -->
+            <div class="cta-section">
+                <a href="{{ tracking_url }}" class="cta-button">📍 Track Your Order</a>
+            </div>
+            
+            <!-- Help Section -->
+            <div class="section" style="margin-bottom: 0;">
+                <div class="section-title" style="border: none; padding: 0; margin-bottom: 12px;">
+                    <span class="emoji">❓</span> Need Help?
+                </div>
+                <p style="font-size: 13px; color: #6b7280; margin-bottom: 8px;">
+                    <strong>📧 Email:</strong> <a href="mailto:support@pawarjewellery.com" style="color: #8b5cf6; text-decoration: none;">support@pawarjewellery.com</a>
+                </p>
+                <p style="font-size: 13px; color: #6b7280; margin-bottom: 8px;">
+                    <strong>📱 Phone:</strong> +91 9876543210
+                </p>
+                <p style="font-size: 13px; color: #6b7280;">
+                    <strong>⏰ Hours:</strong> Mon-Sun, 10 AM - 6 PM IST
+                </p>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footer-content">
+                <strong style="font-size: 14px;">Pawar Jewellery</strong>
+                <p>✨ Where Elegance Meets Tradition ✨</p>
+            </div>
+            
+            <div class="footer-divider"></div>
+            
+            <p>© 2024 Pawar Jewellery. All rights reserved.</p>
+            <p style="margin-top: 10px; font-size: 11px; color: #9ca3af;">
+                This is an automated email. Please do not reply to this email.
+            </p>
+            
+            <div class="social-links">
+                <a href="https://facebook.com" title="Facebook">f</a>
+                <a href="https://instagram.com" title="Instagram">📷</a>
+                <a href="https://twitter.com" title="Twitter">𝕏</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

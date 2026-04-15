@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #faf8f5;
+    color: #111827;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-violet-700 hover:bg-violet-800 text-white font-medium py-3 px-6 rounded-sm transition-all duration-200 text-sm tracking-wide;
+  }
+
+  .btn-dark {
+    @apply bg-gray-900 hover:bg-black text-white font-medium py-3 px-6 rounded-sm transition-all duration-200 text-sm tracking-wide;
+  }
+
+  .btn-outline {
+    @apply border border-gray-300 hover:border-violet-600 text-gray-800 hover:text-violet-700 font-medium py-3 px-6 rounded-sm transition-all duration-200 text-sm tracking-wide;
+  }
+
+  .btn-whatsapp {
+    @apply bg-white border border-green-500 text-green-600 hover:bg-green-50 font-medium py-3 px-6 rounded-sm transition-all duration-200 text-sm;
+  }
+
+  .section-title {
+    @apply font-display text-3xl md:text-4xl text-gray-900 font-light tracking-wide;
+  }
+
+  .card-product {
+    @apply bg-white border border-[#ede8e0] rounded-sm overflow-hidden shadow-card hover:shadow-hover transition-all duration-300;
+  }
+
+  .input-field {
+    @apply w-full border border-[#e2ddd7] rounded-sm px-4 py-2.5 text-sm text-gray-800 bg-white focus:outline-none focus:border-violet-500 focus:ring-1 focus:ring-violet-200 transition-all;
+  }
+
+  .nav-link {
+    @apply text-gray-700 hover:text-violet-700 font-medium text-sm transition-colors duration-150;
+  }
+
+  .divider-ornament {
+    @apply flex items-center gap-3 justify-center my-6;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f5f0eb; }
+::-webkit-scrollbar-thumb { background: #c9bfb3; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #a89b8c; }
+
+/* Hero slider fade */
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-slide { animation: fadeSlide 0.6s ease forwards; }
+
+/* Product image zoom */
+.img-zoom { transition: transform 0.5s ease; }
+.group:hover .img-zoom { transform: scale(1.06); }
+
+/* Skeleton loader */
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #ede8e0 25%, #e5dfd6 37%, #ede8e0 63%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+/* Tab active underline */
+.tab-active {
+  border-bottom: 2px solid #7c3aed;
+  color: #7c3aed;
+}

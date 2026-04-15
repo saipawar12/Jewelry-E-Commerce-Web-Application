@@ -1,0 +1,430 @@
+[INFO] 2026-03-24 16:50:06,716 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-24 16:50:47,052 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\services.py changed, reloading.
+[INFO] 2026-03-24 16:50:47,629 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-24 16:50:57,530 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\services.py changed, reloading.
+[INFO] 2026-03-24 16:50:58,042 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-24 16:51:49,321 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-24 16:51:53,454 django.request Not Found: /
+[WARNING] 2026-03-24 16:51:53,534 django.request Not Found: /favicon.ico
+[INFO] 2026-03-24 16:55:26,422 store.services Order confirmation email sent to saipawar1218@gmail.com for order #2
+[INFO] 2026-03-24 16:55:57,376 store.services Order confirmation email sent to saipawar1218@gmail.com for order #2
+[WARNING] 2026-03-24 16:56:58,207 django.request Not Found: /orders/2/
+[WARNING] 2026-03-24 16:56:58,281 django.request Not Found: /favicon.ico
+[INFO] 2026-03-24 17:01:36,996 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\services.py changed, reloading.
+[INFO] 2026-03-24 17:01:37,530 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-24 17:01:41,200 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py changed, reloading.
+[INFO] 2026-03-24 17:01:41,703 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-24 17:01:48,438 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py changed, reloading.
+[INFO] 2026-03-24 17:01:48,921 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-24 17:02:44,930 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py changed, reloading.
+[INFO] 2026-03-24 17:02:45,423 django.utils.autoreload Watching for file changes with StatReloader
+[ERROR] 2026-03-24 17:05:36,175 store.services Error sending order cancellation email: [Errno 11001] getaddrinfo failed
+[INFO] 2026-03-24 18:58:24,961 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\models.py changed, reloading.
+[INFO] 2026-03-24 18:58:25,823 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-24 18:58:35,252 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\serializers.py changed, reloading.
+[INFO] 2026-03-24 18:58:36,217 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-24 19:00:54,770 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\serializers.py changed, reloading.
+[INFO] 2026-03-24 19:00:55,557 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-24 19:01:09,411 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-24 19:02:16,026 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-24 19:02:55,004 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-24 19:09:41,518 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-24 19:19:38,903 django.request Bad Request: /api/apply-coupon/
+[INFO] 2026-03-25 11:54:55,878 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-25 11:59:47,656 django.request Bad Request: /api/apply-coupon/
+[INFO] 2026-03-25 12:00:06,316 store.services Order confirmation email sent to pallavipwagh2309@gmail.com for order #3
+[INFO] 2026-03-25 12:01:10,018 store.services Order confirmation email sent to pallavipwagh2309@gmail.com for order #3
+[WARNING] 2026-03-25 12:02:18,320 django.request Not Found: /
+[WARNING] 2026-03-25 12:02:18,555 django.request Not Found: /favicon.ico
+[WARNING] 2026-03-25 12:59:19,400 django.request Not Found: /
+[INFO] 2026-03-25 14:35:07,878 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-25 14:36:02,221 django.request Not Found: /
+[WARNING] 2026-03-25 14:36:02,284 django.request Not Found: /favicon.ico
+[INFO] 2026-03-25 15:09:35,248 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-25 15:13:22,689 django.request Unauthorized: /api/auth/login/
+[INFO] 2026-03-25 15:21:20,465 store.services Order confirmation email sent to saipawar1218@gmail.com for order #4
+[INFO] 2026-03-25 15:21:55,837 store.services Order confirmation email sent to saipawar1218@gmail.com for order #4
+[WARNING] 2026-03-25 15:23:03,770 django.request Not Found: /
+[WARNING] 2026-03-25 15:23:03,885 django.request Not Found: /favicon.ico
+[INFO] 2026-03-25 15:31:55,595 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py changed, reloading.
+[INFO] 2026-03-25 15:31:56,298 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-25 15:32:05,616 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py changed, reloading.
+[INFO] 2026-03-25 15:32:06,188 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-25 15:32:14,107 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\pawar_jewellery\settings.py changed, reloading.
+[INFO] 2026-03-25 15:32:14,626 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-25 15:32:17,373 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\urls.py changed, reloading.
+[INFO] 2026-03-25 15:32:17,992 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-25 15:33:46,645 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\urls.py changed, reloading.
+[INFO] 2026-03-25 15:33:47,664 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-25 15:34:05,792 django.request Unauthorized: /api/auth/login/
+[ERROR] 2026-03-25 15:34:27,803 django.request Internal Server Error: /api/auth/forgot-password/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py", line 149, in forgot_password
+    user = User.objects.get(email=email)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 640, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 2!
+[ERROR] 2026-03-25 15:34:32,240 django.request Internal Server Error: /api/auth/forgot-password/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py", line 149, in forgot_password
+    user = User.objects.get(email=email)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 640, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 2!
+[INFO] 2026-03-25 15:37:29,471 django.utils.autoreload Watching for file changes with StatReloader
+[ERROR] 2026-03-25 15:38:34,363 django.request Internal Server Error: /api/auth/forgot-password/
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py", line 149, in forgot_password
+    user = User.objects.get(email=email)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\query.py", line 640, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 2!
+[ERROR] 2026-03-25 15:38:58,000 django.request Internal Server Error: /api/auth/forgot-password/
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py", line 149, in forgot_password
+    user = User.objects.get(email=email)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\query.py", line 640, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 2!
+[ERROR] 2026-03-25 15:48:13,852 django.request Internal Server Error: /api/auth/forgot-password/
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py", line 149, in forgot_password
+    user = User.objects.get(email=email)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\query.py", line 640, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 2!
+[ERROR] 2026-03-25 15:48:15,644 django.request Internal Server Error: /api/auth/forgot-password/
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py", line 149, in forgot_password
+    user = User.objects.get(email=email)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\query.py", line 640, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 2!
+[ERROR] 2026-03-25 15:48:18,030 django.request Internal Server Error: /api/auth/forgot-password/
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py", line 149, in forgot_password
+    user = User.objects.get(email=email)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\query.py", line 640, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 2!
+[ERROR] 2026-03-25 15:48:19,373 django.request Internal Server Error: /api/auth/forgot-password/
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py", line 149, in forgot_password
+    user = User.objects.get(email=email)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\query.py", line 640, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 2!
+[ERROR] 2026-03-25 15:48:20,205 django.request Internal Server Error: /api/auth/forgot-password/
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py", line 149, in forgot_password
+    user = User.objects.get(email=email)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\query.py", line 640, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 2!
+[ERROR] 2026-03-25 15:48:21,131 django.request Internal Server Error: /api/auth/forgot-password/
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py", line 149, in forgot_password
+    user = User.objects.get(email=email)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\query.py", line 640, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 2!
+[ERROR] 2026-03-25 15:48:23,687 django.request Internal Server Error: /api/auth/forgot-password/
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py", line 149, in forgot_password
+    user = User.objects.get(email=email)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\query.py", line 640, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 2!
+[INFO] 2026-03-25 15:49:48,265 store.services Order cancellation email sent to saipawar1218@gmail.com for order #4
+[ERROR] 2026-03-25 15:53:06,361 django.request Internal Server Error: /api/auth/forgot-password/
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py", line 149, in forgot_password
+    user = User.objects.get(email=email)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\venv\lib\site-packages\django\db\models\query.py", line 640, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 2!
+[INFO] 2026-03-25 17:13:51,057 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py changed, reloading.
+[INFO] 2026-03-25 17:13:52,277 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-25 17:13:56,340 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py changed, reloading.
+[INFO] 2026-03-25 17:13:57,310 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-25 17:14:01,280 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\pawar_jewellery\settings.py changed, reloading.
+[INFO] 2026-03-25 17:14:02,209 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-25 17:17:26,941 django.utils.autoreload C:\Users\Admin\Downloads\pawar_jewellery\pawar_jewellery\backend\store\views.py changed, reloading.
+[INFO] 2026-03-25 17:17:27,725 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-03-26 16:02:03,911 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-26 16:51:20,464 django.request Bad Request: /api/subscribe/
+[INFO] 2026-03-26 16:54:32,458 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-26 16:55:25,390 django.request Not Found: /
+[WARNING] 2026-03-26 16:55:25,527 django.request Not Found: /favicon.ico
+[WARNING] 2026-03-26 17:10:06,224 django.request Unauthorized: /api/wishlist/add/
+[WARNING] 2026-03-26 17:10:07,435 django.request Unauthorized: /api/wishlist/add/
+[WARNING] 2026-03-26 17:10:08,614 django.request Unauthorized: /api/wishlist/add/
+[WARNING] 2026-03-26 17:10:09,483 django.request Unauthorized: /api/wishlist/add/
+[WARNING] 2026-03-26 17:10:14,958 django.request Unauthorized: /api/wishlist/add/
+[WARNING] 2026-03-26 17:10:58,638 django.request Bad Request: /api/auth/register/
+[WARNING] 2026-03-26 17:11:34,263 django.request Bad Request: /api/auth/register/
+[INFO] 2026-03-26 17:29:19,579 store.services Order confirmation email sent to pawarsushil713@gmail.com for order #5
+[INFO] 2026-03-26 17:29:57,005 store.services Order confirmation email sent to pawarsushil713@gmail.com for order #5
+[INFO] 2026-03-26 17:32:42,776 store.services Order cancellation email sent to pawarsushil713@gmail.com for order #5
+[INFO] 2026-03-27 09:40:11,395 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-27 09:46:40,737 django.request Not Found: /
+[WARNING] 2026-03-27 09:46:40,808 django.request Not Found: /favicon.ico
+[INFO] 2026-03-27 14:54:24,545 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-03-27 14:57:47,698 django.request Not Found: /
+[INFO] 2026-04-03 11:25:53,274 django.utils.autoreload Watching for file changes with StatReloader
+[WARNING] 2026-04-03 11:26:27,852 django.request Unauthorized: /api/metal-rates/
+[WARNING] 2026-04-03 11:26:27,853 django.request Unauthorized: /api/categories/
+[WARNING] 2026-04-03 11:26:27,857 django.request Unauthorized: /api/products/
+[WARNING] 2026-04-03 11:26:27,858 django.request Unauthorized: /api/products/
+[WARNING] 2026-04-03 11:26:27,859 django.request Unauthorized: /api/auth/profile/
+[WARNING] 2026-04-03 11:26:27,907 django.request Unauthorized: /api/metal-rates/
+[WARNING] 2026-04-03 11:26:27,909 django.request Unauthorized: /api/categories/
+[WARNING] 2026-04-03 11:26:27,912 django.request Unauthorized: /api/products/
+[WARNING] 2026-04-03 11:26:27,913 django.request Unauthorized: /api/products/
+[WARNING] 2026-04-03 11:26:27,915 django.request Unauthorized: /api/auth/profile/
+[WARNING] 2026-04-03 11:26:43,970 django.request Unauthorized: /api/wishlist/add/
+[WARNING] 2026-04-03 11:26:44,927 django.request Unauthorized: /api/wishlist/add/
+[WARNING] 2026-04-03 11:26:45,149 django.request Unauthorized: /api/wishlist/add/
+[WARNING] 2026-04-03 11:26:46,449 django.request Unauthorized: /api/wishlist/add/
+[INFO] 2026-04-07 13:32:21,377 django.utils.autoreload Watching for file changes with StatReloader
+[INFO] 2026-04-15 17:13:21,717 django.utils.autoreload Watching for file changes with StatReloader
